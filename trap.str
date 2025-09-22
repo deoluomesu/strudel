@@ -1,0 +1,28 @@
+setcpm(35/4)
+
+// sound("bd - oh sd - hh bd - hh - hh - sd oh - bd bd - oh sd - hh bd - hh - hh - sd - oh oh").bank("AkaiLinn")
+// sound("bd [hh hh hh]  rim bd [hh hh hh hh hh hh] bd rim --, casio hh casio hh")
+const drums  = sound(`bd bd - - - - bd bd - - bd -  rim - - - 
+       bd bd - - - - bd bd - - [bd bd] - rim bd - -, 
+      hh hh [hh hh] hh rim hh [hh hh hh hh] - hh hh hh hh - hh hh [hh hh hh] 
+      hh hh [hh - hh] [-  hh] rim hh [hh hh hh hh] - hh hh hh hh - [hh hh] hh [hh hh hh hh hh hh]`)
+
+
+  // note("<[g3,b3,e4]!2 [a3,c3,e4] [b3,d3,f#4]>")
+  //   .n("<1 2 3 4 5 6 7 8 9 10>/2")
+  //   .s("sine")
+  //   .velocity(0.25)
+  //   .often(n => n.ply(2))
+  //   .release(0.125)
+  //   .decay("<0.1 0.25 0.3 0.4>")
+  //   .sustain(0)
+  //   .cutoff("<1000 2000 4000>")
+  //   .fast(4) 
+
+
+ const melody = note("[e2 g3 b3<e3 e3> <e4  c4> - b3 -]*4")
+ const bassLine =  note("[<c2 a1 e2 e2>]*2").sound("gm_acoustic_bass")
+  // note("[[e5 -] [d4 c3 <b4 b4>]]*4").sound("recorder_alto_stacc")
+
+   
+stack(drums, melody, bassLine) 
