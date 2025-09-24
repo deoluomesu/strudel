@@ -1,8 +1,10 @@
-setcpm(35/4)
+samples('C:/Users/DELL/dev/Strudel Projects/Dirt-Samples')
+
+//setcpm(35/4)
 
 // sound("bd - oh sd - hh bd - hh - hh - sd oh - bd bd - oh sd - hh bd - hh - hh - sd - oh oh").bank("AkaiLinn")
 // sound("bd [hh hh hh]  rim bd [hh hh hh hh hh hh] bd rim --, casio hh casio hh")
-const drums  = sound(`bd bd - - - - bd bd - - bd -  rim - - - 
+const drums  = note(`bd bd - - - - bd bd - - bd -  rim - - - 
        bd bd - - - - bd bd - - [bd bd] - rim bd - -, 
       hh hh [hh hh] hh rim hh [hh hh hh hh] - hh hh hh hh - hh hh [hh hh hh] 
       hh hh [hh - hh] [-  hh] rim hh [hh hh hh hh] - hh hh hh hh - [hh hh] hh [hh hh hh hh hh hh]`)
